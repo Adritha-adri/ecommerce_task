@@ -1,0 +1,151 @@
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  padding: 10px;
+}
+    
+
+.container{
+    height: 500px;
+    margin-top: 5%;
+}
+.img{
+    height: 150%;
+}
+
+
+
+.card{
+    width: 100%;
+    height: 80%;
+
+}
+.card-footer{
+    height: 10%;
+    width: 100%;
+    margin-right: 100%;
+    background-color:rgb(238, 147, 215);
+    font-style: oblique;
+    font-size:40px;
+    
+}
+.products{
+  padding: 2px;
+  display: flex;
+  justify-content: space-evenly;
+  height: 350px;
+  margin-top: 10%;
+
+}
+
+.card-img-top{
+
+    
+
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+
+}
+.productrow{
+  
+  display: flex;
+  justify-content: space-evenly;
+  height: 350px;
+
+}
+
+
+.heading{
+    font-size: 40px;
+    text-align: center;
+    margin-top: 10%;
+}
+.text-purple{
+  color: rgb(22, 14, 29);
+}
+.text-pink{
+  color: #ef329e;
+}
+.btn-purple{
+  background-color: rgb(156, 104, 204);
+
+}
+.container:hover{
+  transform: scale(1.1);
+}
+.animated-text{
+  color: rgb(63, 26, 97);
+  font-size: 3rem;
+  opacity:1;
+  color:rgb(63, 26, 97);
+  text-shadow:
+    0 0 7px #fff,
+    0 0 10px #fff,
+    0 0 21px #fff,
+    0 0 42px rgb(255, 0, 221),
+    0 0 82px rgb(238, 0, 255),
+    
+}
+.fab{
+  color: #190430;
+}
+.caption{
+  font-family:Pacifico,cursive
+}
+.img{
+  height: 450px;margin-left: 26%;
+  width: 80%;
+  margin-bottom: 10%;
+  
+}
+a{
+  color: #eeebf0;
+  text-decoration: none;
+}
+a:hover{
+  color: rgb(17, 18, 18);
+}
+
+.product_img{
+  width: 150px;
+  height: 30px;
+  margin-left: 0%;
+}
+.price_right{
+
+  margin-right: 600px;
+}
+
+
+.container2{
+  width: 400px;
+  padding:20px;
+  border-radius: 10px;
+  border: 1px solid plum;
+  height: 600px;
+}
+.profile{
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.card-row1{
+  display: flex;
+  justify-content: space-between;
+  gap:10px;
+}
+
+.section-title{
+  font-weight: bold;
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+.list-item{
+  margin-left: 10px;
+}
+.btn1{
+  margin-top: 40px;
+}
